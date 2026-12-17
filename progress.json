@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:39:29.861Z",
+  "generated_at": "2026-12-17T01:49:22.780Z",
   "items": {
     "intuition:both-lights-green": {
       "kind": "intuition",
@@ -63,6 +63,19 @@
       "path": "intuition/how-many-heads-how-many-heads",
       "first_solved_at": "2026-12-17T01:39:29.252Z",
       "last_pushed_at": "2026-12-17T01:39:29.252Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:calls-per-minute": {
+      "kind": "intuition",
+      "id": "calls-per-minute",
+      "title": "Calls per minute",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/calls-per-minute",
+      "path": "intuition/calls-per-minute-calls-per-minute",
+      "first_solved_at": "2026-12-17T01:49:22.219Z",
+      "last_pushed_at": "2026-12-17T01:49:22.219Z",
       "language": "python",
       "lines": 10
     }
