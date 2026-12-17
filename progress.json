@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:49:22.780Z",
+  "generated_at": "2026-12-17T01:56:51.184Z",
   "items": {
     "intuition:both-lights-green": {
       "kind": "intuition",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-17T01:49:22.219Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:until-the-first-six": {
+      "kind": "intuition",
+      "id": "until-the-first-six",
+      "title": "Until the first six",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/until-the-first-six",
+      "path": "intuition/until-the-first-six-until-the-first-six",
+      "first_solved_at": "2026-12-17T01:56:50.505Z",
+      "last_pushed_at": "2026-12-17T01:56:50.505Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
