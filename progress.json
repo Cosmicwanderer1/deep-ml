@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:56:51.184Z",
+  "generated_at": "2026-12-17T02:12:46.058Z",
   "items": {
     "intuition:both-lights-green": {
       "kind": "intuition",
@@ -89,6 +89,19 @@
       "path": "intuition/until-the-first-six-until-the-first-six",
       "first_solved_at": "2026-12-17T01:56:50.505Z",
       "last_pushed_at": "2026-12-17T01:56:50.505Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:the-bus-you-wait-for": {
+      "kind": "intuition",
+      "id": "the-bus-you-wait-for",
+      "title": "The bus you wait for",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/the-bus-you-wait-for",
+      "path": "intuition/the-bus-you-wait-for-the-bus-you-wait-for",
+      "first_solved_at": "2026-12-17T02:12:45.272Z",
+      "last_pushed_at": "2026-12-17T02:12:45.272Z",
       "language": "python",
       "lines": 9
     }

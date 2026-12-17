@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 0 problems · 0 labs · 0 math · 7 intuition
+**8** solved · 0 problems · 0 labs · 0 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-17 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-16 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-16 | [solution](intuition/switch-or-stay-switch-or-stay) |
+| [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-17 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-17 | [solution](intuition/until-the-first-six-until-the-first-six) |
 
 ---
