@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 0 problems · 0 labs · 0 math · 4 intuition
+**5** solved · 0 problems · 0 labs · 0 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-16 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Collect them all](https://www.deep-ml.com/intuition/collect-them-all) | easy | 2026-12-16 | [solution](intuition/collect-them-all-collect-them-all) |
+| [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-17 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-16 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-16 | [solution](intuition/switch-or-stay-switch-or-stay) |
 
