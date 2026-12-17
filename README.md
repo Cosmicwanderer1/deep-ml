@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 0 problems · 0 labs · 0 math · 10 intuition
+**11** solved · 0 problems · 0 labs · 0 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-16 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-17 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-17 | [solution](intuition/until-the-first-six-until-the-first-six) |
+| [Where does the weather settle?](https://www.deep-ml.com/intuition/where-does-the-weather-settle) | easy | 2026-12-17 | [solution](intuition/where-does-the-weather-settle-where-does-the-weather-settle) |
 | [Why sums look like bells](https://www.deep-ml.com/intuition/why-sums-look-like-bells) | easy | 2026-12-17 | [solution](intuition/why-sums-look-like-bells-why-sums-look-like-bells) |
 
 ---
