@@ -1,0 +1,10 @@
+import math
+def bell_for_sum(dice, sides):
+    # dice: how many dice are rolled and added up
+    # sides: how many sides each die has, numbered 1 to sides
+    # return [centre, width]: the mean of the total and its standard deviation
+    centre = dice *(1 + sides) / 2
+    var = dice * (sides ** 2 - 1) / 12
+    width = math.sqrt(var)
+    return [centre, width]
+
