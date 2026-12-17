@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:14:34.769Z",
+  "generated_at": "2026-12-17T07:37:10.500Z",
   "items": {
     "intuition:both-lights-green": {
       "kind": "intuition",
@@ -156,6 +156,19 @@
       "last_pushed_at": "2026-12-17T07:14:34.276Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:rare-disease-test": {
+      "kind": "intuition",
+      "id": "rare-disease-test",
+      "title": "The rare disease test",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/rare-disease-test",
+      "path": "intuition/rare-disease-test-the-rare-disease-test",
+      "first_solved_at": "2026-12-17T07:37:10.068Z",
+      "last_pushed_at": "2026-12-17T07:37:10.068Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
