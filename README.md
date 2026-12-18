@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**16** solved · 0 problems · 0 labs · 0 math · 16 intuition
+**17** solved · 0 problems · 0 labs · 0 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-17 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-17 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-16 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
+| [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-18 | [solution](intuition/how-surprising-how-surprising) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-17 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-16 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-17 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
