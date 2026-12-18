@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 0 problems · 0 labs · 0 math · 18 intuition
+**19** solved · 0 problems · 0 labs · 0 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [A reward now or later](https://www.deep-ml.com/intuition/reward-now-or-later) | easy | 2026-12-18 | [solution](intuition/reward-now-or-later-a-reward-now-or-later) |
 | [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-18 | [solution](intuition/best-question-best-question-to-ask) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-16 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Calls per minute](https://www.deep-ml.com/intuition/calls-per-minute) | easy | 2026-12-17 | [solution](intuition/calls-per-minute-calls-per-minute) |
