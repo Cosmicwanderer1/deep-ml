@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 0 problems · 0 labs · 0 math · 15 intuition
+**16** solved · 0 problems · 0 labs · 0 math · 16 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-17 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-17 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-18 | [solution](intuition/two-clues-two-clues) |
+| [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-18 | [solution](intuition/two-for-two-two-for-two) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-17 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Where does the weather settle?](https://www.deep-ml.com/intuition/where-does-the-weather-settle) | easy | 2026-12-17 | [solution](intuition/where-does-the-weather-settle-where-does-the-weather-settle) |
 | [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-18 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
