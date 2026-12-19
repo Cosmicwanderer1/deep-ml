@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 0 problems · 0 labs · 0 math · 23 intuition
+**24** solved · 0 problems · 0 labs · 0 math · 24 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Collect them all](https://www.deep-ml.com/intuition/collect-them-all) | easy | 2026-12-16 | [solution](intuition/collect-them-all-collect-them-all) |
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-17 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Don’t wait for the end](https://www.deep-ml.com/intuition/dont-wait-for-the-end) | easy | 2026-12-19 | [solution](intuition/dont-wait-for-the-end-don-t-wait-for-the-end) |
+| [Grade on a curve](https://www.deep-ml.com/intuition/grade-on-a-curve) | easy | 2026-12-19 | [solution](intuition/grade-on-a-curve-grade-on-a-curve) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-17 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-16 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-18 | [solution](intuition/how-surprising-how-surprising) |
